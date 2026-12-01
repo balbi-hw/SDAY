@@ -1,0 +1,13 @@
+backend/build/
+backend.zip
+node_modules/
+.tools/
+.m2/
+backend/.m2/
+backend/target/
+*.log
+outputs/load-tests/
+scripts/load/reports/
+scripts/load/run-lan.ps1
+summary.json
+frontend/audio/*.mp3

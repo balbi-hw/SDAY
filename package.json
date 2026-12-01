@@ -1,0 +1,18 @@
+{
+  "name": "ssafy-quiz-battle",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/start.ps1",
+    "test:integration": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/maven.ps1 test",
+    "test": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test.ps1",
+    "test:web": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/maven.ps1 test",
+    "test:frontend": "node --test scripts/frontend.test.mjs",
+    "format": "prettier --write frontend",
+    "format:check": "prettier --check frontend"
+  },
+  "devDependencies": {
+    "jsdom": "26.1.0",
+    "prettier": "3.6.2"
+  }
+}
