@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>자율 3반 · 퀴즈룸</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <a class="brand" href="/player" aria-label="자율 3반 퀴즈룸 홈"
+          ><span class="brand-icon">3</span>자율 3반<span class="brand-sub">SSAFY</span></a
+        >
+        <div class="header-right" role="status">서버 연결 중…</div>
+      </header>
+      <main>
+        <div class="page-actions"></div>
+        <section class="host-controls" aria-label="진행자 라운드 제어" hidden></section>
+        <div class="workspace">
+          <section class="board card">
+            <div class="panel-heading">
+              <div>
+                <span class="eyebrow">QUESTION BOARD</span>
+                <h1>오늘의 문제판</h1>
+              </div>
+              <div class="board-actions">
+                <span class="board-count"></span>
+                <div class="board-scoreboard-slot"></div>
+              </div>
+            </div>
+            <div class="legend">
+              <span><i class="available"></i>선택 가능</span
+              ><span><i class="selected"></i>선택한 문제</span><span><i class="done"></i>완료</span
+              ><span>팀 색상 · 정답자 기록</span>
+            </div>
+            <div class="question-grid"></div>
+            <div class="board-footer">
+              <span>↗ 높은 번호일수록 더 높은 점수!</span><span>번호 × 100점</span>
+            </div>
+          </section>
+          <aside class="detail-column"></aside>
+        </div>
+        <footer>
+          <span>QUIZ ROOM <b>·</b> 작은 정답이 모여, 큰 즐거움이 되는 시간</span
+          ><span>시간 제한 없이, 함께 즐겨요.</span>
+        </footer>
+      </main>
+    </div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
