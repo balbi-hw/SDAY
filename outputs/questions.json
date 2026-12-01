@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "C1",
+      "name": "노래"
+    },
+    {
+      "id": "C2",
+      "name": "유행 / 밈"
+    },
+    {
+      "id": "C3",
+      "name": "인물"
+    },
+    {
+      "id": "C4",
+      "name": "영화 제목"
+    },
+    {
+      "id": "C5",
+      "name": "CS - Network"
+    }
+  ],
+  "questions": [
+    {
+      "id": "C1Q1",
+      "categoryId": "C1",
+      "number": 1,
+      "difficulty": 1,
+      "prompt": "음악을 듣고 곡명을 맞혀 주세요!",
+      "acceptedAnswers": [
+        "NEON", "Neon", "neon", "네온"
+      ],
+      "musicClip": {"videoId": "uSQD0SdxvE4", "startSeconds": 0, "endSeconds": 2, "hints": [{"startSeconds": 0, "endSeconds": 2}, {"startSeconds": 25, "endSeconds": 29}, {"startSeconds": 50, "endSeconds": 56}]},
+      "imageFile": "네온.webp",
+      "points": 100
+    },
+    {
+      "id": "C1Q2",
+      "categoryId": "C1",
+      "number": 2,
+      "difficulty": 2,
+      "prompt": "음악을 듣고 곡명을 맞혀 주세요!",
+      "acceptedAnswers": [
+        "ETA", "eta", "Eta", "E T A", "e t a", "이티에이", "이 티 에이"
+      ],
+      "musicClip": {"videoId": "XCkpalH6Ppk", "startSeconds": 0, "endSeconds": 2, "hints": [{"startSeconds": 0, "endSeconds": 2}, {"startSeconds": 5, "endSeconds": 9}, {"startSeconds": 10, "endSeconds": 16}]},
+      "imageFile": "ETA.jpg",
+      "points": 200
+    },
+    {
+      "id": "C1Q3",
+      "categoryId": "C1",
+      "number": 3,
+      "difficulty": 3,
+      "prompt": "음악을 듣고 곡명을 맞혀 주세요!",
+      "acceptedAnswers": [
+        "오늘만 I LOVE YOU", "오늘만 I Love You", "오늘만 I love you", "오늘만 i love you", "오늘만ILOVEYOU", "오늘만ILoveYou", "오늘만iloveyou", "오늘만 아이 러브 유", "오늘만 아이러브유", "오늘만아이러브유", "IF I SAY, I LOVE YOU", "If I Say, I Love You", "if i say, i love you", "IF I SAY I LOVE YOU", "if i say i love you"
+      ],
+      "musicClip": {"videoId": "XVrO_3lnbig", "startSeconds": 0, "endSeconds": 2, "hints": [{"startSeconds": 0, "endSeconds": 2}, {"startSeconds": 20, "endSeconds": 24}, {"startSeconds": 40, "endSeconds": 46}], "loopHint": {"startSeconds": 42, "endSeconds": 111}},
+      "imageFile": "오늘만.jpg",
+      "points": 300
+    },
+    {
+      "id": "C1Q4",
+      "categoryId": "C1",
+      "number": 4,
+      "difficulty": 4,
+      "prompt": "음악을 듣고 곡명을 맞혀 주세요!",
+      "imageFile": "잘지내자.jpg",
+      "acceptedAnswers": [
+        "잘 지내자 우리", "잘지내자우리"
+      ],
+      "musicClip": {"videoId": "MbSAeRQl0Xw", "startSeconds": 0, "endSeconds": 2, "hints": [{"startSeconds": 0, "endSeconds": 2}, {"startSeconds": 20, "endSeconds": 24}, {"startSeconds": 40, "endSeconds": 46}], "loopHint": {"startSeconds": 79, "endSeconds": 119}},
+      "points": 400
+    },
+    {
+      "id": "C1Q5",
+      "categoryId": "C1",
+      "number": 5,
+      "difficulty": 5,
+      "prompt": "음악을 듣고 곡명을 맞혀 주세요!",
+      "acceptedAnswers": [
+        "After School", "After school", "after school", "AFTER SCHOOL", "AfterSchool", "afterschool", "AFTERSCHOOL", "애프터스쿨", "애프터 스쿨", "에프터스쿨", "에프터 스쿨"
+      ],
+      "musicClip": {"videoId": "psoyfapc_nc", "startSeconds": 0, "endSeconds": 2, "hints": [{"startSeconds": 0, "endSeconds": 2}, {"startSeconds": 25, "endSeconds": 29}, {"startSeconds": 55, "endSeconds": 61}], "loopHint": {"startSeconds": 40, "endSeconds": 60}},
+      "imageFile": "애프터스쿨.jpg",
+      "points": 500
+    },
+    {
+      "id": "C2Q1",
+      "categoryId": "C2",
+      "number": 1,
+      "difficulty": 1,
+      "prompt": "해당 유행어를 입력해주세요.",
+      "acceptedAnswers": [
+        "거제 야호", "거제야호", "거제 야호!", "거제야호!", "거제 야호~", "거제야호~"
+      ],
+      "imageFile": "C2Q1.jpg",
+      "points": 100
+    },
+    {
+      "id": "C2Q2",
+      "categoryId": "C2",
+      "number": 2,
+      "difficulty": 2,
+      "prompt": "다음 대사의 빈칸에 들어갈 단어를 입력해 주세요.\n\n나 왜 이 순간 [ ? ]할 것 같지, [ ? ]할건가보다",
+      "acceptedAnswers": [
+        "영원"
+      ],
+      "imageFile": "영원.jpg",
+      "points": 200
+    },
+    {
+      "id": "C2Q3",
+      "categoryId": "C2",
+      "number": 3,
+      "difficulty": 3,
+      "prompt": "해당 음식 이름을 입력해주세요.",
+      "acceptedAnswers": [
+        "머랭롤", "머랭 롤", "머랭롤케이크", "머랭 롤 케이크", "딸기머랭롤", "딸기 머랭 롤", "딸기머랭 롤", "딸기 머랭롤"
+      ],
+      "imageFile": "C2Q2.jpg",
+      "points": 300
+    },
+    {
+      "id": "C2Q4",
+      "categoryId": "C2",
+      "number": 4,
+      "difficulty": 4,
+      "prompt": "해당 문제의 정답을 입력해주세요.",
+      "acceptedAnswers": [
+        "삑궷츢"
+      ],
+      "imageFile": "C2Q4.jpg",
+      "points": 400
+    },
+    {
+      "id": "C2Q5",
+      "categoryId": "C2",
+      "number": 5,
+      "difficulty": 5,
+      "prompt": "아이찡의 ‘이거 제 이모지야’에서 말하는 이모지를 입력해 주세요.",
+      "acceptedAnswers": [
+        "🤨"
+      ],
+      "imageFile": "아이찡.png",
+      "points": 500
+    },
+    {
+      "id": "C3Q1",
+      "categoryId": "C3",
+      "number": 1,
+      "difficulty": 1,
+      "prompt": "사진 속 인물의 이름을 입력해 주세요.",
+      "acceptedAnswers": [
+        "유영우"
+      ],
+      "imageFile": "유영우.webp",
+      "points": 100
+    },
+    {
+      "id": "C3Q2",
+      "categoryId": "C3",
+      "number": 2,
+      "difficulty": 2,
+      "prompt": "사진 속 인물의 이름을 입력해 주세요.",
+      "acceptedAnswers": [
+        "양의지"
+      ],
+      "imageFile": "양의지.jpeg",
+      "points": 200
+    },
+    {
+      "id": "C3Q3",
+      "categoryId": "C3",
+      "number": 3,
+      "difficulty": 3,
+      "prompt": "사진 속 인물의 이름을 입력해 주세요.",
+      "acceptedAnswers": [
+        "다리오 아모데이", "다리오아모데이", "Dario Amodei", "dario amodei", "DarioAmodei", "darioamodei"
+      ],
+      "imageFile": "다리오아모데이.webp",
+      "points": 300
+    },
+    {
+      "id": "C3Q4",
+      "categoryId": "C3",
+      "number": 4,
+      "difficulty": 4,
+      "prompt": "사진 속 인물의 이름을 입력해 주세요.",
+      "acceptedAnswers": [
+        "로렌 탄", "로렌탄", "로런 탄", "로런탄", "Lauren Tan", "lauren tan", "LaurenTan", "laurentan"
+      ],
+      "imageFile": "maxresdefault.jpg",
+      "points": 400
+    },
+    {
+      "id": "C3Q5",
+      "categoryId": "C3",
+      "number": 5,
+      "difficulty": 5,
+      "prompt": "사진 속 인물의 이름을 입력해 주세요.",
+      "acceptedAnswers": [
+        "리누스 토르발스", "리누스토르발스", "리누스 토발즈", "리누스토발즈", "Linus Torvalds", "linus torvalds", "LinusTorvalds", "linustorvalds"
+      ],
+      "imageFile": "images.jpg",
+      "points": 500
+    },
+    {
+      "id": "C4Q1",
+      "categoryId": "C4",
+      "number": 1,
+      "difficulty": 1,
+      "prompt": "사진을 보고 영화 제목을 맞혀 주세요.",
+      "acceptedAnswers": [
+        "어벤져스 엔드게임", "어벤져스: 엔드게임", "어벤져스엔드게임", "어벤저스 엔드게임", "어벤저스: 엔드게임", "어벤저스엔드게임", "Avengers: Endgame", "Avengers Endgame", "avengers endgame"
+      ],
+      "imageFile": "ironman.jpg",
+      "points": 100
+    },
+    {
+      "id": "C4Q2",
+      "categoryId": "C4",
+      "number": 2,
+      "difficulty": 2,
+      "prompt": "사진을 보고 영화 제목을 맞혀 주세요.",
+      "acceptedAnswers": [
+        "극장판 체인소 맨: 레제편", "극장판 체인소 맨 레제편", "극장판 체인소맨 레제편", "극장판 체인소맨: 레제편", "극장판체인소맨레제편", "체인소맨 극장판 레제편", "체인소맨극장판레제편", "체인소 맨 레제편", "체인소맨 레제편", "체인소맨레제편","Chainsaw Man: Reze Arc", "Chainsaw Man The Movie Reze Arc"
+      ],
+      "imageFile": "809063.jpg",
+      "points": 200
+    },
+    {
+      "id": "C4Q3",
+      "categoryId": "C4",
+      "number": 3,
+      "difficulty": 3,
+      "prompt": "사진을 보고 영화 제목을 맞혀 주세요.",
+      "acceptedAnswers": [
+        "광해, 왕이 된 남자", "광해 왕이 된 남자", "광해 왕이된 남자", "광해왕이된남자", "광해, 왕이된 남자", "Masquerade", "masquerade"
+      ],
+      "imageFile": "광해.png",
+      "points": 300
+    },
+    {
+      "id": "C4Q4",
+      "categoryId": "C4",
+      "number": 4,
+      "difficulty": 4,
+      "prompt": "사진을 보고 영화 제목을 맞혀 주세요.",
+      "acceptedAnswers": [
+        "프로젝트 헤일메리", "프로젝트 헤일 메리", "프로젝트헤일메리", "Project Hail Mary", "project hail mary", "ProjectHailMary"
+      ],
+      "imageFile": "헤일메리.jpg",
+      "points": 400
+    },
+    {
+      "id": "C4Q5",
+      "categoryId": "C4",
+      "number": 5,
+      "difficulty": 5,
+      "prompt": "사진을 보고 영화 제목을 맞혀 주세요.",
+      "acceptedAnswers": [
+        "피아니스트", "The Pianist", "the pianist", "Pianist", "pianist"
+      ],
+      "imageFile": "피아니스트1.jpg",
+      "additionalImageFile": "피아니스트2.png",
+      "points": 500
+    },
+    {
+      "id": "C5Q1",
+      "categoryId": "C5",
+      "number": 1,
+      "difficulty": 1,
+      "prompt": "youtube.com → IP 주소\n도메인 이름을 IP 주소로 변환하는 시스템은?",
+      "acceptedAnswers": [
+        "DNS", "dns", "Dns", "디엔에스", "Domain Name System", "domain name system"
+      ],
+      "points": 100
+    },
+    {
+      "id": "C5Q2",
+      "categoryId": "C5",
+      "number": 2,
+      "difficulty": 2,
+      "prompt": "유선 LAN에서 MAC 주소를 사용해\n프레임을 주고받습니다.\n이 데이터 링크 계층 기술은?",
+      "acceptedAnswers": [
+        "이더넷", "Ethernet", "ethernet", "ETHERNET"
+      ],
+      "points": 200
+    },
+    {
+      "id": "C5Q3",
+      "categoryId": "C5",
+      "number": 3,
+      "difficulty": 3,
+      "prompt": "IP 주소와 포트 번호로\n통신의 한쪽 끝을 나타냅니다.\n응용 프로그램이 데이터를 주고받는 이 인터페이스는?",
+      "acceptedAnswers": [
+        "소켓", "Socket", "socket", "SOCKET"
+      ],
+      "points": 300
+    },
+    {
+      "id": "C5Q4",
+      "categoryId": "C5",
+      "number": 4,
+      "difficulty": 4,
+      "prompt": "응용 프로그램이 TCP·UDP 소켓을\n생성하고 사용할 수 있도록 지원합니다.\n이 소켓을 제공하고 관리하는 주체는?",
+      "acceptedAnswers": [
+        "운영체제", "운영 체제", "OS", "os", "Os", "Operating System", "operating system", "오퍼레이팅 시스템", "오퍼레이팅시스템"
+      ],
+      "points": 400
+    },
+    {
+      "id": "C5Q5",
+      "categoryId": "C5",
+      "number": 5,
+      "difficulty": 5,
+      "prompt": "TCP 통신의 송신 과정\n데이터 → 세그먼트 → 패킷 → 프레임\n각 계층의 제어 정보가 추가됩니다.\n이 과정을 무엇이라고 할까요?",
+      "acceptedAnswers": [
+        "캡슐화", "Encapsulation", "encapsulation", "ENCAPSULATION"
+      ],
+      "points": 500
+    }
+  ],
+  "practiceQuestion": {
+    "id": "PQ1",
+    "prompt": "음악을 듣고 곡명을 맞혀 주세요!",
+    "imageFile": "bad.jpg",
+    "acceptedAnswers": ["BAD", "Bad", "bad", "배드"],
+    "musicClip": {"videoId": "-q_S27LbNKU", "startSeconds": 0, "endSeconds": 2, "hints": [{"startSeconds": 0, "endSeconds": 2}, {"startSeconds": 20, "endSeconds": 24}, {"startSeconds": 40, "endSeconds": 46}], "loopHint": {"startSeconds": 160, "endSeconds": 186}}
+  },
+  "bonusQuestions": [
+    {
+      "id": "BQ1",
+      "prompt": "자율 프로젝트 기간 동안 가장 고생해주시고 가상 감사한 분들 다섯 분은 누구일까요! 다섯 분의 성함을 한 번에 모두 입력해 주세요!\n\n 힌트) 아래사진",
+      "imageFiles": ["도훈코치님.png", "유진코치님.png", "예진코치님.png", "bonus-portrait-04.png", "컨설턴트님.png"],
+      "answerMatch": "ALL_CONTAIN",
+      "acceptedAnswers": ["김도훈", "정유진", "정예진", "성민주", "한기철"]
+    }
+  ]
+}

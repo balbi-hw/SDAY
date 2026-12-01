@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "C1",
+      "name": "카테고리 1"
+    },
+    {
+      "id": "C2",
+      "name": "카테고리 2"
+    },
+    {
+      "id": "C3",
+      "name": "카테고리 3"
+    },
+    {
+      "id": "C4",
+      "name": "카테고리 4"
+    },
+    {
+      "id": "C5",
+      "name": "카테고리 5"
+    }
+  ],
+  "questions": [
+    {
+      "id": "C1Q1",
+      "categoryId": "C1",
+      "number": 1,
+      "difficulty": 1,
+      "prompt": "1번",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "musicClip": {"videoId": "ee2mcqcGL_c", "startSeconds": 5, "endSeconds": 13},
+      "imageFile": "C2Q1.jpg",
+      "additionalImageFile": "C2Q2.jpg",
+      "points": 100
+    },
+    {
+      "id": "C1Q2",
+      "categoryId": "C1",
+      "number": 2,
+      "difficulty": 2,
+      "prompt": "2번",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "points": 200
+    },
+    {
+      "id": "C1Q3",
+      "categoryId": "C1",
+      "number": 3,
+      "difficulty": 3,
+      "prompt": "3번",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "points": 300
+    },
+    {
+      "id": "C1Q4",
+      "categoryId": "C1",
+      "number": 4,
+      "difficulty": 4,
+      "prompt": "4번",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "points": 400
+    },
+    {
+      "id": "C1Q5",
+      "categoryId": "C1",
+      "number": 5,
+      "difficulty": 5,
+      "prompt": "5번",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "points": 500
+    },
+    {
+      "id": "C2Q1",
+      "categoryId": "C2",
+      "number": 1,
+      "difficulty": 1,
+      "prompt": "1번",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "points": 100
+    },
+    {
+      "id": "C2Q2",
+      "categoryId": "C2",
+      "number": 2,
+      "difficulty": 2,
+      "prompt": "2번",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "points": 200
+    },
+    {
+      "id": "C2Q3",
+      "categoryId": "C2",
+      "number": 3,
+      "difficulty": 3,
+      "prompt": "3번",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "points": 300
+    },
+    {
+      "id": "C2Q4",
+      "categoryId": "C2",
+      "number": 4,
+      "difficulty": 4,
+      "prompt": "4번",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "points": 400
+    },
+    {
+      "id": "C2Q5",
+      "categoryId": "C2",
+      "number": 5,
+      "difficulty": 5,
+      "prompt": "5번",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "points": 500
+    },
+    {
+      "id": "C3Q1",
+      "categoryId": "C3",
+      "number": 1,
+      "difficulty": 1,
+      "prompt": "1번",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "points": 100
+    },
+    {
+      "id": "C3Q2",
+      "categoryId": "C3",
+      "number": 2,
+      "difficulty": 2,
+      "prompt": "2번",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "points": 200
+    },
+    {
+      "id": "C3Q3",
+      "categoryId": "C3",
+      "number": 3,
+      "difficulty": 3,
+      "prompt": "3번",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "points": 300
+    },
+    {
+      "id": "C3Q4",
+      "categoryId": "C3",
+      "number": 4,
+      "difficulty": 4,
+      "prompt": "4번",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "points": 400
+    },
+    {
+      "id": "C3Q5",
+      "categoryId": "C3",
+      "number": 5,
+      "difficulty": 5,
+      "prompt": "5번",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "points": 500
+    },
+    {
+      "id": "C4Q1",
+      "categoryId": "C4",
+      "number": 1,
+      "difficulty": 1,
+      "prompt": "1번",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "points": 100
+    },
+    {
+      "id": "C4Q2",
+      "categoryId": "C4",
+      "number": 2,
+      "difficulty": 2,
+      "prompt": "2번",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "points": 200
+    },
+    {
+      "id": "C4Q3",
+      "categoryId": "C4",
+      "number": 3,
+      "difficulty": 3,
+      "prompt": "3번",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "points": 300
+    },
+    {
+      "id": "C4Q4",
+      "categoryId": "C4",
+      "number": 4,
+      "difficulty": 4,
+      "prompt": "4번",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "points": 400
+    },
+    {
+      "id": "C4Q5",
+      "categoryId": "C4",
+      "number": 5,
+      "difficulty": 5,
+      "prompt": "5번",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "points": 500
+    },
+    {
+      "id": "C5Q1",
+      "categoryId": "C5",
+      "number": 1,
+      "difficulty": 1,
+      "prompt": "1번",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "points": 100
+    },
+    {
+      "id": "C5Q2",
+      "categoryId": "C5",
+      "number": 2,
+      "difficulty": 2,
+      "prompt": "2번",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "points": 200
+    },
+    {
+      "id": "C5Q3",
+      "categoryId": "C5",
+      "number": 3,
+      "difficulty": 3,
+      "prompt": "3번",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "points": 300
+    },
+    {
+      "id": "C5Q4",
+      "categoryId": "C5",
+      "number": 4,
+      "difficulty": 4,
+      "prompt": "4번",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "points": 400
+    },
+    {
+      "id": "C5Q5",
+      "categoryId": "C5",
+      "number": 5,
+      "difficulty": 5,
+      "prompt": "5번",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "points": 500
+    }
+  ],
+  "bonusQuestions": [
+    { "id": "BQ1", "prompt": "보너스 시험 문제", "imageFiles": ["도훈코치님.png", "유진코치님.png", "예진코치님.png", "bonus-portrait-04.png", "컨설턴트님.png"], "answerMatch": "ALL_CONTAIN", "acceptedAnswers": ["김도훈", "정유진", "정예진", "성민주", "한기철"] }
+  ]
+}
